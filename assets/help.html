@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width">
+<title>LED Football Advanced help</title>
+<style>
+:root { color-scheme: light dark; }
+body { max-width: 44rem; margin: 0 auto; padding: 1.5rem;
+       font: 1.125rem/1.6 Arial, Helvetica, sans-serif; }
+h1, h2, h3 { line-height: 1.2; }
+h2 { margin-top: 2.2rem; }
+table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+th, td { border: 1px solid; padding: .45rem .7rem; text-align: left;
+         vertical-align: top; }
+li { margin: .4rem 0; }
+</style>
+</head>
+<body>
+<main>
+<h1>LED Football Advanced help</h1>
+<nav aria-labelledby="contents">
+<h2 id="contents">On this page</h2>
+<ul>
+<li><a href="#start">Start</a></li>
+<li><a href="#how-to-play">How to play</a></li>
+<li><a href="#choose-a-game">Choose a game</a></li>
+<li><a href="#how-to-play-the-extended-games">How to play the extended games</a></li>
+<li><a href="#practice">Practice</a></li>
+<li><a href="#settings">Settings</a></li>
+<li><a href="#menus">Menus</a></li>
+<li><a href="#by-ear">Playing LED Football Advanced by ear</a></li>
+</ul>
+</nav>
+<p>Football with passes, kicks and running back. The original game plays like Mattel's Football 2 of 1978: ten yards of lights, three lanes, a receiver who gets free, kickoffs, punts and field goals. Blind and sighted players play the same game by the same rules, and you can play it entirely by ear.</p>
+<p>In the extended games you choose the play, throw to one of two receivers who run routes, and defend as the safety.</p>
+<p>Play starts the original. To play the newer games, set Game type in the main menu to extended.</p>
+<h2 id="start">Start</h2>
+<p>On Windows, download the installer from the <a href="https://github.com/krperry/led-football-advanced/releases/latest">latest release</a> and run it. You do not need Python or an administrator password. The installer is not signed, so Windows may warn about it. If there is no release yet, run it from the source code.</p>
+<p>To run from the source code, install <a href="https://docs.astral.sh/uv/">uv</a> and use:</p>
+<pre><code>uv run main.py</code></pre>
+<p>It speaks through JAWS, NVDA or another running screen reader, and uses Windows speech if there is none. Stereo headphones are best, but one ear or one speaker is enough.</p>
+<p>New to the game? Open Help, then Learn the sounds. <a href="#by-ear">ACCESSIBILITY.md</a> teaches the game by ear.</p>
+<h2 id="how-to-play">How to play</h2>
+<p>This plays like Mattel's Football 2 of 1978. You have ten yards of the field in front of you, with three lanes. Home runs to the right and Visitor to the left. When you run off the end, the next ten yards come.</p>
+<p>Every play begins with S or C. S tells the down, the yards to go and the place. C tells the score and the time. Both bring the teams to the line. Then any arrow starts the play. One press is one yard, or one lane.</p>
+<p>Five defenders come for you. Three stand in front of you, one in each lane. Lead them to one side, and run where the lane is clear. You may also run back. You have four downs to go ten yards.</p>
+<p>To pass, step back and wait. When the receiver is in your lane, and no defender past the line is between you, press P. If a defender is there, he takes the ball. If the receiver is in another lane, the pass is incomplete. After the catch you run with the receiver.</p>
+<p>K before the play starts is a punt. For a field goal, first step back two yards, then press K. Its length is chance: from the 10 yard line it nearly always goes in, and from the 45 almost never. If it misses, the other side starts at its 20.</p>
+<p>A touchdown is worth 7 points, a field goal 3, and a safety 2, when you are caught behind your own goal line. There are four quarters of 15 minutes. Each minute takes 10 seconds, and the clock runs only while the ball is in play.</p>
+<p>For blind players: a beep is a defender in your lane, high when he is near. Two short ones that go up or down are the lanes above and below. A low click means that your lane is clear. A bell is the receiver: it bends up or down to his lane. Two quick bells mean that a pass will be caught.</p>
+<p>The original was made for two players who hand it over, and the machine always defends. You can play like that, or let the computer play Visitor.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">Arrows</th><td>Run one yard, or change the lane</td></tr>
+<tr><th scope="row">P</th><td>Pass</td></tr>
+<tr><th scope="row">K</th><td>Kick off, punt, or kick a field goal</td></tr>
+<tr><th scope="row">S</th><td>Status: down, yards to go and place. It also brings the teams to the line.</td></tr>
+<tr><th scope="row">C</th><td>Score and time. It also brings the teams to the line.</td></tr>
+<tr><th scope="row">Space or Enter</th><td>The next thing to do: line up, kick off, or pass</td></tr>
+<tr><th scope="row">D</th><td>Where the defenders and the receiver are</td></tr></tbody></table>
+<p>These keys work in every game:</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">R</th><td>What happened last</td></tr>
+<tr><th scope="row">Backspace</th><td>The last message again</td></tr>
+<tr><th scope="row">F1</th><td>What to do now. Press it again for the full help page.</td></tr>
+<tr><th scope="row">Escape</th><td>Stop the game and open the game menu</td></tr></tbody></table>
+<p>The question keys never change the game. The mouse can press the keys and cards in the picture, but is never needed.</p>
+<h2 id="choose-a-game">Choose a game</h2>
+<p>The main menu has Play, Game type, the game, Options, High scores, Settings and Help. The game remembers what you chose, also the next time you start it.</p>
+<p>Game type is original or extended.</p>
+<h3 id="the-original-game">The original game</h3>
+<p>Options:</p>
+<ul><li><strong>Players:</strong> 1, against the computer; 2, taking turns. At first 1. The original was made for two who hand it over.</li>
+<li><strong>Speed:</strong> level 1, PRO 1; level 1, PRO 2; level 2, PRO 1; level 2, PRO 2. At first level 1, PRO 1. How often the defenders move.</li>
+<li><strong>Lanes to hear:</strong> all three; only mine. At first all three.</li></ul>
+<h3 id="the-extended-games">The extended games</h3>
+<ul><li><strong>Full game:</strong> four quarters</li>
+<li><strong>Two-minute drill:</strong> 45 seconds of play for one touchdown</li>
+<li><strong>Overtime:</strong> in turn from 24 yards away, until one side is ahead</li></ul>
+<p>Options:</p>
+<ul><li><strong>Players:</strong> 1, against the computer; 2, taking turns. At first 1. The original was made for two who hand it over.</li>
+<li><strong>Computer players:</strong> easy; regular; hard. At first regular.</li>
+<li><strong>Quarter:</strong> 30 seconds, 1 minute or 2 minutes of play. At first 1 minute.</li>
+<li><strong>Practice:</strong> Open receivers, Passing practice and Pass defense.</li></ul>
+<h2 id="how-to-play-the-extended-games">How to play the extended games</h2>
+<p>In these games the field is 7 rows high, and you choose the play: 1 is a run, 2 a short pass, and 3 a long pass. Space snaps the ball. Hold the arrows to run. Two arrows together run diagonally.</p>
+<p>Two receivers run their routes, one from the top and one from the bottom. A slant turns to the middle, and a hook stops after four steps. A streak goes straight on, and a post turns to the middle far away. L tells you the routes before the snap.</p>
+<p>Each receiver has a sound: a bell for the top one, and two short notes for the bottom one. Its height is the row. When a second, high note rings with it, he is open. Tab changes the receiver, and Space or P throws to him. T and B throw to the top and the bottom one at once.</p>
+<p>The ball flies to the place where the receiver will be. Each defender beside him may knock it down, or take it. You must throw from behind the line, and not more than 40 yards. Don't wait too long: after two and a half seconds the line breaks.</p>
+<p>Buzzes are the defenders near you: a plain one is in your row, and one that goes up or down is above or below you. Higher is nearer.</p>
+<p>When the computer has the ball you are the safety, the last defender. Hold the arrows to run to the one with the ball, and touch him. His sound comes from his side, and bends up or down to his row. Beside a receiver you can break up the pass.</p>
+<p>K kicks: a field goal when you are near enough, or else a punt. Notes rise: press K or Space at one with a bell in it. The meter has ten lights, and with the tenth the kick goes wide.</p>
+<p>You have four downs to go ten yards. A touchdown is worth 7, a field goal 3 and a safety 2. The clock runs only during plays.</p>
+<p>Full game has four quarters. In the two-minute drill you have 45 seconds of play for one touchdown from your 26 yard line. In overtime both sides start in turn 24 yards from the goal, until one is ahead.</p>
+<p>Two players: the one with the ball has the arrows. The other one is the safety, with W, A, S and D.</p>
+<table><thead><tr><th scope="col">Key</th><th scope="col">What it does</th></tr></thead><tbody><tr><th scope="row">1, 2 and 3</th><td>Choose a run, a short pass or a long pass</td></tr>
+<tr><th scope="row">Space or Enter</th><td>Snap the ball, throw, or stop the kick</td></tr>
+<tr><th scope="row">Arrows</th><td>Run. Hold them.</td></tr>
+<tr><th scope="row">Tab</th><td>The other receiver</td></tr>
+<tr><th scope="row">P</th><td>Pass</td></tr>
+<tr><th scope="row">T and B</th><td>Pass to the top or bottom receiver</td></tr>
+<tr><th scope="row">K</th><td>Kick, and stop the meter</td></tr>
+<tr><th scope="row">W, A, S and D</th><td>Run as the safety, for two players</td></tr>
+<tr><th scope="row">S</th><td>Score and time</td></tr>
+<tr><th scope="row">Y</th><td>Down, yards to go and place</td></tr>
+<tr><th scope="row">L</th><td>The receivers and their routes</td></tr>
+<tr><th scope="row">D</th><td>Where the defenders are</td></tr>
+<tr><th scope="row">C</th><td>Score and time, also for two players</td></tr></tbody></table>
+<h2 id="practice">Practice</h2>
+<p>Practice is in Options, when Game type is extended.</p>
+<ul><li><strong>Open receivers:</strong> ten passes without defenders</li>
+<li><strong>Passing practice:</strong> ten passes against defenders</li>
+<li><strong>Pass defense:</strong> stop ten passes as the safety</li></ul>
+<h2 id="settings">Settings</h2>
+<p>The game remembers your choices and high scores in this folder:</p>
+<pre><code>%APPDATA%\LED Football Advanced</code></pre>
+<ul><li>Sounds for blind players: on or off. When off, a game has only the game sounds and no speech. Then it plays like the handheld.</li>
+<li>Game sounds: on or off. These are all the other sounds in a game.</li>
+<li>Announcements: full, short or off</li>
+<li>Speakers: stereo or mono</li>
+<li>Volumes: a master volume and one for each kind of sound. Each can be turned off.</li>
+<li>Display: brightness, high contrast, full screen. The window can be any size.</li>
+<li>Opening announcement: on, off, or play it now</li>
+<li>Try the sound device again: if it did not open at the start</li>
+<li>Restore the default settings: asks first</li></ul>
+<p>Settings change what you hear and see. They never make the game easier. Your screen reader sets the volume of the speech.</p>
+<h2 id="menus">Menus</h2>
+<p>Use Up and Down Arrow or Tab, then Enter or Right Arrow. Left Arrow or Escape goes back. The mouse also works. Leaving the window stops the game, and three ticks count you in when you go on.</p>
+<h2 id="by-ear">Playing LED Football Advanced by ear</h2>
+<p>You need no sight, no stereo and no fast speech to play. The sounds and the picture show the same game at the same moment. Neither tells more than the other, and playing by ear is not an easier game.</p>
+<h3 id="the-first-game-by-ear">The first game by ear</h3>
+<ol><li>Choose Play, then press K or Space to kick off. The computer runs back and has its four downs. Wait for your turn.</li>
+<li>When you have the ball, press S. It tells the down and brings the teams to the line.</li>
+<li>Press the arrow for back twice: Left Arrow when you run to the right. The defenders come after you.</li>
+<li>The bell is your receiver. It bends up when he is in the lane above you, and down when he is below. Get into his lane.</li>
+<li>When you hear two quick bells, press P at once. The pass will be caught, and you run with the receiver.</li>
+<li>Now run where your lane clicks. When a beep gets high, change the lane.</li>
+<li>In the new games press 3 for a long pass, then Space. Wait until a high note rings with a receiver, and throw with Space, T or B.</li></ol>
+<p>F1 tells you what to do at any time.</p>
+<h3 id="the-sounds">The sounds</h3>
+<p>Learn the sounds, in Help, plays each of them. Sound quiz tests you.</p>
+<table><thead><tr><th scope="col">What it is</th><th scope="col">What you hear</th></tr></thead><tbody><tr><th scope="row">Your step</th><td>A soft note, high in a high lane or row</td></tr>
+<tr><th scope="row">A defender in your lane</th><td>A beep: the higher, the nearer</td></tr>
+<tr><th scope="row">Your lane is clear</th><td>A low click</td></tr>
+<tr><th scope="row">The lanes above and below</th><td>Two short beeps that go up or down</td></tr>
+<tr><th scope="row">The receiver (original)</th><td>A bell in your lane, or a slide up or down to his</td></tr>
+<tr><th scope="row">A pass will be caught (original)</th><td>Two quick bells</td></tr>
+<tr><th scope="row">The receivers (new games)</th><td>A bell for the top one, and two short notes for the bottom one, at the height of the row. A high note with it: he is open.</td></tr>
+<tr><th scope="row">The one with the ball, when you defend</th><td>A round tone from his side, that bends to his row; twice when he is near</td></tr>
+<tr><th scope="row">The kick meter (new games)</th><td>Rising notes; a good one has a bell in it</td></tr>
+<tr><th scope="row">Kickoff</th><td>The charge tune</td></tr>
+<tr><th scope="row">One whistle</th><td>Tackled, or an incomplete pass</td></tr>
+<tr><th scope="row">Two whistles</th><td>The other side gets the ball</td></tr>
+<tr><th scope="row">Touchdown or field goal</th><td>A fanfare</td></tr>
+<tr><th scope="row">Safety</th><td>Two tones</td></tr>
+<tr><th scope="row">End of a quarter</th><td>A buzzer</td></tr></tbody></table>
+<h3 id="one-ear-or-one-speaker">One ear or one speaker</h3>
+<p>Set Speakers to mono in Settings. Low ticks before a sound then mean left, and high ticks after it mean right. One to three ticks tell how far. No ticks mean straight ahead.</p>
+<h3 id="braille-and-tactile-displays">Braille and tactile displays</h3>
+<p>Everything that is spoken goes through your screen reader, which can also show it in braille. The question keys give the whole state of the game in words, so a one-line display is enough. In the original game no key has to be held down. In the new games you hold the arrows to run. This has not been tried with a Monarch or any other device.</p>
+<h3 id="speech">Speech</h3>
+<p>The game speaks through JAWS, NVDA or another running screen reader, or else Windows speech. Settings, then Announcements, has full, short and off. Off keeps what you must act on. Backspace says the last message again, and R tells what happened before it.</p>
+<h3 id="if-something-is-wrong">If something is wrong</h3>
+<ul><li><strong>No sounds:</strong> open Settings and choose Try the sound device again. Then look at Sounds for blind players, Game sounds and the master volume.</li>
+<li><strong>No speech:</strong> make sure your screen reader is running, and that Sounds for blind players is on.</li>
+<li><strong>One sound hides another:</strong> turn that kind of sound down under Settings, then Volumes.</li>
+<li><strong>Lost in a game:</strong> press Escape. Everything stops, and stays stopped until you go on.</li></ul>
+<h3 id="what-has-not-been-tested">What has not been tested</h3>
+<p>The automatic tests check that sounds and words match the game. When this was written, no blind person had tested version 1.0.0. Nor had it been tried with each screen reader or a braille display, or by a person judging whether the sounds are pleasant and easy to tell apart. Please report what you find at <a href="https://github.com/krperry/led-football-advanced/issues">the project's issues page</a>.</p>
+</main>
+</body>
+</html>
