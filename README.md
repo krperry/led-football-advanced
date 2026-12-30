@@ -186,6 +186,64 @@ Practice is in Options, when Game type is extended.
 - **Passing practice:** ten passes against defenders
 - **Pass defense:** stop ten passes as the safety
 
+## Game controller
+
+A game controller works as soon as you connect it. You never need one. The
+names are those of an Xbox controller. On a PlayStation controller, A is
+Cross, B is Circle, X is Square and Y is Triangle.
+
+### The original game
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Run one yard, or change the lane. |
+| A | The next thing to do: line up, kick off, or pass. |
+| B | Pass. |
+| X | Kick off, punt, or kick a field goal. |
+| Y | Where the defenders and the receiver are. |
+| Left bumper | Score and time. It also brings the teams to the line. |
+| Right bumper | Status: down, yards to go and place. It also brings the teams to the line. |
+
+### The new games
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Run. Hold them. |
+| Left stick | It goes in eight directions. |
+| A | Snap the ball, throw, or stop the kick. |
+| B | Before the snap: choose a long pass. After it: pass. |
+| X | Before the snap: choose a run. After it: the other receiver. |
+| Y | Before the snap: choose a short pass. After it: where the defenders are. |
+| Left bumper | Pass to the top receiver. |
+| Right bumper | Pass to the bottom receiver. |
+| Left trigger | The receivers and their routes. |
+| Right trigger | Kick, and stop the meter. |
+| Right stick, left and right | Choose a character. Press the stick to type it. Choose a run, a short pass or a long pass. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Score and time; Down, yards to go and place. |
+| Second controller | With two people and two controllers, each has one side. The side that defends runs with the left stick or the directional pad. |
+
+### In every game
+
+| Control | What it does |
+| --- | --- |
+| Start | Stop the game and open the game menu, or go on. |
+| Back | What to do now. Press it again for the full help page. |
+| Press the left stick | The last message again. |
+
+### In the menus
+
+| Control | What it does |
+| --- | --- |
+| Directional pad or left stick | Up and down choose a line. Hold it to go on. Left goes back. |
+| A | Choose the line. |
+| B | Go back. |
+| X | The last message again. |
+| Left and right bumper | The first and the last line. |
+| Back | Help. |
+
+The controller vibrates with what happens in the game, if it can. Controller
+vibration, in Settings, turns that on or off for all LED games.
+
 ## Settings
 
 The game remembers your choices and high scores in this folder:
@@ -253,6 +311,8 @@ on Linux and macOS, but that has not been tried.
 - `handheld.py`: keys, words and sounds of the original
 - `plays.py`: keys, words and sounds of the new games
 - `fields.py`: held arrows, sides and the round of guiding sounds
+- `gamepad.py` and `gamepad_keys.py`: game controllers, the same in all LED
+  games
 - `main.py`: the menus, options and high scores
 - `players.py`: one running game, and the app around it
 - `engine.py`: the steady clock under the rules
