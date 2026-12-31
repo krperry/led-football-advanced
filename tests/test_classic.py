@@ -241,7 +241,7 @@ def test_a_player_who_only_listens_gains_ground(tmp_path):
                 elif sound[1] == "beside":
                     lanes[1 if sound[3] else -1] = sound[2], step
             if heard(app, "open_pass"):
-                app.key(pygame.K_p)
+                app.key(pygame.K_t)
                 continue
             known = {lane: far if step - when < 8 else 9
                      for lane, (far, when) in lanes.items()}

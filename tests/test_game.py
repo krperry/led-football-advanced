@@ -171,7 +171,7 @@ def test_a_player_who_only_listens_completes_passes(tmp_path):
             if game.state != LIVE:
                 break
             if open_ones:
-                app.key((pygame.K_t, pygame.K_b)[open_ones[-1]])
+                app.key((pygame.K_g, pygame.K_b)[open_ones[-1]])
                 app.played.clear()
         run_for(app, 2)
     assert game.good >= 4
@@ -196,3 +196,26 @@ def test_held_arrows_run_and_two_players_share_the_keys(tmp_path):
     place = game.holder
     run_for(app, 0.4)
     assert game.holder == place
+
+
+@pytest.mark.parametrize("key, who", [
+    (pygame.K_t, None), (pygame.K_p, None), (pygame.K_SPACE, None),
+    (pygame.K_g, 0), (pygame.K_b, 1)])
+@pytest.mark.parametrize("chosen", [0, 1])
+def test_the_left_hand_throws(tmp_path, monkeypatch, key, who, chosen):
+    app = make_app(tmp_path)
+    app.welcoming = False
+    app.start_play("Passing practice", 8)
+    game = app.now.game
+    app.key(pygame.K_3)
+    app.key(pygame.K_SPACE)
+    run_for(app, 0.3)
+    game.chosen = chosen
+    thrown = []
+    real = game.throw
+    monkeypatch.setattr(game, "throw", lambda *a: (thrown.append(a),
+                                                   real(*a)))
+    app.key(key)
+    assert thrown == [() if who is None else (who,)]
+    assert game.state != LIVE or game.chosen == (chosen if who is None
+                                                 else who)

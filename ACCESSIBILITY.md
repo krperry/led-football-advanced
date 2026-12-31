@@ -14,11 +14,11 @@ other, and playing by ear is not an easier game.
    defenders come after you.
 4. The bell is your receiver. It bends up when he is in the lane above you,
    and down when he is below. Get into his lane.
-5. When you hear two quick bells, press P at once. The pass will be caught,
+5. When you hear two quick bells, press T at once. The pass will be caught,
    and you run with the receiver.
 6. Now run where your lane clicks. When a beep gets high, change the lane.
 7. In the new games press 3 for a long pass, then Space. Wait until a high
-   note rings with a receiver, and throw with Space, T or B.
+   note rings with a receiver, and throw with Space, G or B.
 
 F1 tells you what to do at any time.
 

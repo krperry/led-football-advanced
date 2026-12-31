@@ -75,7 +75,7 @@ class Board(Device):
         for x, label, key in ((190, "STATUS\nS", pygame.K_s),
                               (320, "SCORE\nC", pygame.K_c),
                               (450, "KICK\nK", pygame.K_k),
-                              (580, "PASS\nP", pygame.K_p)):
+                              (580, "PASS\nT", pygame.K_t)):
             self.key(surface, (x - 52, y + 28, 104, 62), label, key, size=18)
         for x, dy, label, key in ((800, 34, "<", pygame.K_LEFT),
                                   (900, 0, "UP", pygame.K_UP),

@@ -4,7 +4,7 @@ import pygame
 from fields import ARROWS, LETTERS, add
 from game import (HUDDLE, LIVE, LONG, METER, OVER, PASS, RUN, SET, SHORT,
                   YOU, Gridiron as Rules)
-from handheld import Gridiron, down_words
+from handheld import THROW, Gridiron, down_words
 from players import ACT, LEVEL_OPTION
 from shell import plural
 
@@ -32,7 +32,7 @@ class PlayAdvanced(Gridiron):
         "Each receiver has a sound: a bell for the top one, and two short "
         "notes for the bottom one. Its height is the row. When a second, "
         "high note rings with it, he is open. Tab changes the receiver, "
-        "and Space or P throws to him. T and B throw to the top and the "
+        "and Space or T throws to him. G and B throw to the top and the "
         "bottom one at once.",
         "The ball flies to the place where the receiver will be. Each "
         "defender beside him may knock it down, or take it. You must throw "
@@ -59,7 +59,8 @@ class PlayAdvanced(Gridiron):
             ("Space or Enter", "Snap the ball, throw, or stop the kick"),
             ("Arrows", "Run. Hold them."),
             ("Tab", "The other receiver"),
-            ("P", "Pass"), ("T and B", "Pass to the top or bottom receiver"),
+            ("T", "Throw to the receiver you chose"),
+            ("G and B", "Throw to the top or bottom receiver"),
             ("K", "Kick, and stop the meter"),
             ("W, A, S and D", "Run as the safety, for two players"),
             ("S", "Score and time"),
@@ -145,14 +146,14 @@ class PlayAdvanced(Gridiron):
             g.kick()
         elif key == pygame.K_TAB:
             g.choose()
-        elif key in (pygame.K_t, pygame.K_b):
-            g.throw(0 if key == pygame.K_t else 1)
+        elif key in (pygame.K_g, pygame.K_b):
+            g.throw(0 if key == pygame.K_g else 1)
         elif key in ACT and g.state == HUDDLE:
             g.call(g.play)
         elif key in ACT and g.state == SET:
             self.app.be_quiet()
             g.snap()
-        elif key in ACT or key == pygame.K_p:
+        elif key in ACT or key in THROW:
             g.throw()
 
     def release(self, key):

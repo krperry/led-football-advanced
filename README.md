@@ -45,7 +45,7 @@ Lead them to one side, and run where the lane is clear. You may also run back.
 You have four downs to go ten yards.
 
 To pass, step back and wait. When the receiver is in your lane, and no
-defender past the line is between you, press P. If a defender is there, he
+defender past the line is between you, press T. If a defender is there, he
 takes the ball. If the receiver is in another lane, the pass is incomplete.
 After the catch you run with the receiver.
 
@@ -69,7 +69,7 @@ defends. You can play like that, or let the computer play Visitor.
 | Key | What it does |
 |---|---|
 | Arrows | Run one yard, or change the lane |
-| P | Pass |
+| T | Throw a pass |
 | K | Kick off, punt, or kick a field goal |
 | S | Status: down, yards to go and place. It also brings the teams to the line. |
 | C | Score and time. It also brings the teams to the line. |
@@ -132,7 +132,7 @@ before the snap.
 
 Each receiver has a sound: a bell for the top one, and two short notes for the
 bottom one. Its height is the row. When a second, high note rings with it, he
-is open. Tab changes the receiver, and Space or P throws to him. T and B throw
+is open. Tab changes the receiver, and Space or T throws to him. G and B throw
 to the top and the bottom one at once.
 
 The ball flies to the place where the receiver will be. Each defender beside
@@ -168,8 +168,8 @@ safety, with W, A, S and D.
 | Space or Enter | Snap the ball, throw, or stop the kick |
 | Arrows | Run. Hold them. |
 | Tab | The other receiver |
-| P | Pass |
-| T and B | Pass to the top or bottom receiver |
+| T | Throw to the receiver you chose |
+| G and B | Throw to the top or bottom receiver |
 | K | Kick, and stop the meter |
 | W, A, S and D | Run as the safety, for two players |
 | S | Score and time |
@@ -199,7 +199,7 @@ Circle, X is Square and Y is Triangle.
 | --- | --- |
 | Directional pad or left stick | Run one yard, or change the lane. |
 | A | The next thing to do: line up, kick off, or pass. |
-| B | Pass. |
+| B | Throw a pass. |
 | X | Kick off, punt, or kick a field goal. |
 | Y | Where the defenders and the receiver are. |
 | Left bumper | Score and time. It also brings the teams to the line. |
@@ -215,12 +215,12 @@ Circle, X is Square and Y is Triangle.
 | B | Before the snap: choose a long pass. After it: pass. |
 | X | Before the snap: choose a run. After it: the other receiver. |
 | Y | Before the snap: choose a short pass. After it: where the defenders are. |
-| Left bumper | Pass to the top receiver. |
-| Right bumper | Pass to the bottom receiver. |
+| Left bumper | Throw to the top receiver. |
+| Right bumper | Throw to the bottom receiver. |
 | Left trigger | The receivers and their routes. |
 | Right trigger | Kick, and stop the meter. |
 | Right stick, left and right | Choose a character. Press the stick to type it. Choose a run, a short pass or a long pass. |
-| Right stick, up and down | Choose one of these, and press the stick to do it: Score and time; Down, yards to go and place. |
+| Right stick, up and down | Choose one of these, and press the stick to do it: Throw to the receiver you chose; Score and time; Down, yards to go and place. |
 | Second controller | With two people and two controllers, each has one side. The side that defends runs with the left stick or the directional pad. |
 
 ### In every game

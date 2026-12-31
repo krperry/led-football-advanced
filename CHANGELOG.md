@@ -3,6 +3,14 @@
 The version is in `main.py` and `pyproject.toml`, and a test checks that they
 match.
 
+## 1.2.0, 31 December 2026
+
+- T now throws the ball, in the original game and in the new ones. P is hard
+  to reach when the right hand is on the arrow keys. P still works too.
+- In the new games, G throws to the top receiver, where T did that before. B
+  still throws to the bottom one. T, G and B are all keys of the left index
+  finger.
+
 ## 1.1.0, 31 December 2026
 
 - **Game controllers are now off until you turn them on.** If you play with a
