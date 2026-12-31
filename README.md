@@ -81,7 +81,7 @@ These keys work in every game:
 | Key | What it does |
 |---|---|
 | R | What happened last |
-| Backspace | The last message again |
+| Backspace, or Grave (`) | The last message again |
 | F1 | What to do now. Press it again for the full help page. |
 | Escape | Stop the game and open the game menu |
 
@@ -127,7 +127,7 @@ run. Two arrows together run diagonally.
 
 Two receivers run their routes, one from the top and one from the bottom. A
 slant turns to the middle, and a hook stops after four steps. A streak goes
-straight on, and a post turns to the middle far away. L tells you the routes
+straight on, and a post turns to the middle far away. F tells you the routes
 before the snap.
 
 Each receiver has a sound: a bell for the top one, and two short notes for the
@@ -173,8 +173,8 @@ safety, with W, A, S and D.
 | K | Kick, and stop the meter |
 | W, A, S and D | Run as the safety, for two players |
 | S | Score and time |
-| Y | Down, yards to go and place |
-| L | The receivers and their routes |
+| W, or Y for two players | Down, yards to go and place |
+| F | The receivers and their routes |
 | D | Where the defenders are |
 | C | Score and time, also for two players |
 

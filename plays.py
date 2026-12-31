@@ -19,7 +19,7 @@ MEN = ("top receiver", "bottom receiver")
 class PlayAdvanced(Gridiron):
     TOPIC = "The new games"
     HINT = ("1, 2, 3: choose a play   Space: snap, pass   Tab: receiver   "
-            "Arrows: run   K: kick   L: routes   F1: help")
+            "Arrows: run   K: kick   F: routes   F1: help")
     HELP = [
         "In these games the field is 7 rows high, and you choose the play: "
         "1 is a run, 2 a short pass, and 3 a long pass. Space snaps the "
@@ -27,8 +27,8 @@ class PlayAdvanced(Gridiron):
         "diagonally.",
         "Two receivers run their routes, one from the top and one from the "
         "bottom. A slant turns to the middle, and a hook stops after four "
-        "steps. A streak goes straight on, and a post turns to the middle "
-        "far away. L tells you the routes before the snap.",
+        "steps. A streak goes straight on, and a post turns to the middle far "
+        "away. F tells you the routes before the snap.",
         "Each receiver has a sound: a bell for the top one, and two short "
         "notes for the bottom one. Its height is the row. When a second, "
         "high note rings with it, he is open. Tab changes the receiver, "
@@ -64,8 +64,8 @@ class PlayAdvanced(Gridiron):
             ("K", "Kick, and stop the meter"),
             ("W, A, S and D", "Run as the safety, for two players"),
             ("S", "Score and time"),
-            ("Y", "Down, yards to go and place"),
-            ("L", "The receivers and their routes"),
+            ("W, or Y for two players", "Down, yards to go and place"),
+            ("F", "The receivers and their routes"),
             ("D", "Where the defenders are"),
             ("C", "Score and time, also for two players")]
 
@@ -85,10 +85,12 @@ class PlayAdvanced(Gridiron):
     # ---- keys ------------------------------------------------------------
     def questions(self):
         keys = {pygame.K_y: self.down_text, pygame.K_l: self.route_text,
+                pygame.K_f: self.route_text,
                 pygame.K_c: self.score_and_time}
         if self.alone:                   # or else they move the safety
             keys |= {pygame.K_s: self.score_and_time,
-                     pygame.K_d: self.where_text}
+                     pygame.K_d: self.where_text,
+                     pygame.K_w: self.down_text}
         return keys
 
     def score_and_time(self):

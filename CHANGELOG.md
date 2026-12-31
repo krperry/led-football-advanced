@@ -10,6 +10,11 @@ match.
 - In the new games, G throws to the top receiver, where T did that before. B
   still throws to the bottom one. T, G and B are all keys of the left index
   finger.
+- Grave, the key above Tab, says the last message again. Backspace still does
+  it too.
+- In the new games, W tells the down, the yards to go and the place, in place
+  of Y. F tells the routes, in place of L. The old keys still work, and in a
+  game for two Y stays, as W moves the safety there.
 
 ## 1.1.0, 31 December 2026
 
